@@ -2,7 +2,7 @@
 name = "ComfyUI_IC-Light-v2_fal"
 description = "AB IC-Light V2 (fal.ai): relight a subject and change its background from a text prompt, using IC-Light V2 on the fal.ai API (paid, needs FAL_KEY). Optional mask."
 readme = "README.md"
-version = "0.2.0"
+version = "0.2.1"
 license = {file = "LICENSE"}
 dependencies = [
     "fal-client>=0.5.0",
@@ -18,7 +18,8 @@ Repository = "https://github.com/a-und-b/ComfyUI_IC-Light-v2_fal"
 [tool.comfy]
 PublisherId = "a-und-b"
 DisplayName = "AB IC-Light V2 (fal.ai)"
-Icon = ""
+Icon = "https://raw.githubusercontent.com/a-und-b/ComfyUI_IC-Light-v2_fal/main/assets/icon.png"
+Banner = "https://raw.githubusercontent.com/a-und-b/ComfyUI_IC-Light-v2_fal/main/assets/banner.png"
 
 [tool.pytest.ini_options]
 # The repo dir name has hyphens, so pytest cannot import the package

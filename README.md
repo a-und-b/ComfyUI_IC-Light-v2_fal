@@ -2,8 +2,6 @@
 
 # AB IC-Light V2 (fal.ai): relight photos and swap backgrounds in ComfyUI
 
-**Describe the light and the place, get your subject relit to match; IC-Light V2 runs on fal.ai, no local GPU needed.**
-
 <br />
 
 [![Star this repo](https://img.shields.io/github/stars/a-und-b/ComfyUI_IC-Light-v2_fal?style=for-the-badge&logo=github&label=Star&color=yellow)](https://github.com/a-und-b/ComfyUI_IC-Light-v2_fal/stargazers)
@@ -16,7 +14,8 @@
 
 <br />
 
-![Load Image feeds AB IC-Light V2 (fal.ai) with a prompt for warm sunset light from the left, into Preview Image](example_workflows/ab-ic-light-relight-on-fal-preview.png)
+<img src="assets/banner-readme.png" align="top" width="100%" alt="AB IC-Light V2: Describe the light and the place, get your subject relit to match. Runs on fal.ai.">
+<img src="example_workflows/ab-ic-light-relight-on-fal-preview.png" align="top" width="100%" alt="Load Image feeds AB IC-Light V2 (fal.ai) with a prompt for warm sunset light from the left, into Preview Image">
 
 ---
 
