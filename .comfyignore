@@ -2,3 +2,5 @@
 .github/
 tests/
 test.py
+# Shown by URL (README, Registry, Manager), not needed at runtime.
+assets/
